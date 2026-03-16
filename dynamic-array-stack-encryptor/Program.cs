@@ -29,7 +29,11 @@ Console.WriteLine(String.Format("Popped value: {0}", first.SequenceEqual(stack.P
 
 
 
-
+Queue queue = new Queue(key);
+queue.Enqueue(first);
+queue.Enqueue(second);
+Console.WriteLine(String.Format("Dequeued value: {0}", first.SequenceEqual(queue.Dequeue())));
+Console.WriteLine(String.Format("Dequeued value: {0}", second.SequenceEqual(queue.Dequeue())));
 
 
 
